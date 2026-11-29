@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T06:51:59.048072+00:00",
+  "updated": "2026-11-29T16:34:18.049173+00:00",
   "papers": [
     {
       "arxiv_id": "2611.24362",
@@ -300,6 +300,36 @@
       "title": "Revisiting LLMs as Context Engineers",
       "score": 9.0,
       "sent_at": "2026-11-28T16:27:19.438461+00:00"
+    },
+    {
+      "arxiv_id": "2611.34778",
+      "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+      "score": 6.0,
+      "sent_at": "2026-11-29T16:34:17.704385+00:00"
+    },
+    {
+      "arxiv_id": "2611.34776",
+      "title": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
+      "score": 6.0,
+      "sent_at": "2026-11-29T16:34:17.704401+00:00"
+    },
+    {
+      "arxiv_id": "2611.34617",
+      "title": "Evaluating More with Less: Black-Box Test Selection for AI Agents",
+      "score": 6.0,
+      "sent_at": "2026-11-29T16:34:17.704403+00:00"
+    },
+    {
+      "arxiv_id": "2611.34584",
+      "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
+      "score": 6.0,
+      "sent_at": "2026-11-29T16:34:17.704404+00:00"
+    },
+    {
+      "arxiv_id": "2611.34529",
+      "title": "AliceAI-Foundation-80B-A3B-Base",
+      "score": 6.0,
+      "sent_at": "2026-11-29T16:34:17.704406+00:00"
     }
   ],
   "posts": []
