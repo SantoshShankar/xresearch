@@ -1,36 +1,6 @@
 {
   "papers": [
     {
-      "arxiv_id": "2610.39633",
-      "title": "Intrinsic Distribution Matching",
-      "score": 9.0,
-      "sent_at": "2026-10-30T14:39:06.602616+00:00"
-    },
-    {
-      "arxiv_id": "2610.38568",
-      "title": "A-RSI: Adaptive Task Refresh for Zero-Data Multimodal Self-Improvement",
-      "score": 9.0,
-      "sent_at": "2026-10-30T14:39:06.602629+00:00"
-    },
-    {
-      "arxiv_id": "2610.29927",
-      "title": "Your Benchmark Is an Empirical Measure Over Difficulty",
-      "score": 9.0,
-      "sent_at": "2026-10-30T14:39:06.602632+00:00"
-    },
-    {
-      "arxiv_id": "2610.36671",
-      "title": "Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs",
-      "score": 9.0,
-      "sent_at": "2026-10-30T14:39:06.602634+00:00"
-    },
-    {
-      "arxiv_id": "2610.40614",
-      "title": "L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory",
-      "score": 9.0,
-      "sent_at": "2026-10-30T14:39:06.602636+00:00"
-    },
-    {
       "arxiv_id": "2610.39301",
       "title": "Youtu-Parsing-Omni: One Encoder, One Schema, All Modalities",
       "score": 9.0,
@@ -899,6 +869,36 @@
       "title": "Revisiting LLMs as Context Engineers",
       "score": 9.0,
       "sent_at": "2026-11-28T16:27:19.438461+00:00"
+    },
+    {
+      "arxiv_id": "2611.34778",
+      "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+      "score": 6.0,
+      "sent_at": "2026-11-29T16:34:17.704385+00:00"
+    },
+    {
+      "arxiv_id": "2611.34776",
+      "title": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
+      "score": 6.0,
+      "sent_at": "2026-11-29T16:34:17.704401+00:00"
+    },
+    {
+      "arxiv_id": "2611.34617",
+      "title": "Evaluating More with Less: Black-Box Test Selection for AI Agents",
+      "score": 6.0,
+      "sent_at": "2026-11-29T16:34:17.704403+00:00"
+    },
+    {
+      "arxiv_id": "2611.34584",
+      "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
+      "score": 6.0,
+      "sent_at": "2026-11-29T16:34:17.704404+00:00"
+    },
+    {
+      "arxiv_id": "2611.34529",
+      "title": "AliceAI-Foundation-80B-A3B-Base",
+      "score": 6.0,
+      "sent_at": "2026-11-29T16:34:17.704406+00:00"
     }
   ],
   "posts": []
