@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-01T01:37:53.973917+00:00",
+  "updated": "2026-12-02T01:53:00.323521+00:00",
   "papers": [
-    {
-      "arxiv_id": "2611.26629",
-      "title": "Posterior Matching Distillation",
-      "score": 9.0,
-      "sent_at": "2026-11-21T15:42:24.231205+00:00"
-    },
-    {
-      "arxiv_id": "2611.26595",
-      "title": "Coda-DaVinci: Reimagining Video Generation with Code2Video",
-      "score": 9.0,
-      "sent_at": "2026-11-21T15:42:24.231220+00:00"
-    },
-    {
-      "arxiv_id": "2611.26603",
-      "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
-      "score": 9.0,
-      "sent_at": "2026-11-21T15:42:24.231224+00:00"
-    },
-    {
-      "arxiv_id": "2611.26380",
-      "title": "EgoCaptioner: Towards Comprehensive and Fine-Grained Egocentric Video Captioning",
-      "score": 9.0,
-      "sent_at": "2026-11-21T15:42:24.231226+00:00"
-    },
-    {
-      "arxiv_id": "2611.26073",
-      "title": "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators",
-      "score": 9.0,
-      "sent_at": "2026-11-21T15:42:24.231229+00:00"
-    },
     {
       "arxiv_id": "2611.26517",
       "title": "From Seed to BLOOM: Autonomously Growing a Better Out-of-Order Core",
