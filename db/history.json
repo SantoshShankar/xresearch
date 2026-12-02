@@ -869,6 +869,36 @@
       "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
       "score": 9.0,
       "sent_at": "2026-11-30T20:35:05.669426+00:00"
+    },
+    {
+      "arxiv_id": "2612.00577",
+      "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
+      "score": 9.0,
+      "sent_at": "2026-12-02T05:06:38.483263+00:00"
+    },
+    {
+      "arxiv_id": "2611.35688",
+      "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
+      "score": 9.0,
+      "sent_at": "2026-12-02T05:06:38.483280+00:00"
+    },
+    {
+      "arxiv_id": "2611.38151",
+      "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+      "score": 9.0,
+      "sent_at": "2026-12-02T05:06:38.483283+00:00"
+    },
+    {
+      "arxiv_id": "2611.40610",
+      "title": "VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training",
+      "score": 9.0,
+      "sent_at": "2026-12-02T05:06:38.483285+00:00"
+    },
+    {
+      "arxiv_id": "2611.35793",
+      "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+      "score": 9.0,
+      "sent_at": "2026-12-02T05:06:38.483288+00:00"
     }
   ],
   "posts": []
