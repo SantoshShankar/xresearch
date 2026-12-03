@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:48:32.223596+00:00",
+  "updated": "2026-12-03T09:31:33.118784+00:00",
   "papers": [
     {
       "arxiv_id": "2611.27193",
@@ -270,6 +270,36 @@
       "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
       "score": 9.0,
       "sent_at": "2026-12-02T05:06:38.483288+00:00"
+    },
+    {
+      "arxiv_id": "2612.03216",
+      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+      "score": 9.0,
+      "sent_at": "2026-12-03T09:31:32.692700+00:00"
+    },
+    {
+      "arxiv_id": "2612.01413",
+      "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+      "score": 9.0,
+      "sent_at": "2026-12-03T09:31:32.692719+00:00"
+    },
+    {
+      "arxiv_id": "2612.04349",
+      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+      "score": 9.0,
+      "sent_at": "2026-12-03T09:31:32.692724+00:00"
+    },
+    {
+      "arxiv_id": "2612.03900",
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "score": 9.0,
+      "sent_at": "2026-12-03T09:31:32.692728+00:00"
+    },
+    {
+      "arxiv_id": "2612.04169",
+      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+      "score": 9.0,
+      "sent_at": "2026-12-03T09:31:32.692735+00:00"
     }
   ],
   "posts": []
