@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:42:01.375194+00:00",
+  "updated": "2026-12-04T16:29:52.864086+00:00",
   "papers": [
     {
       "arxiv_id": "2611.30989",
@@ -270,6 +270,36 @@
       "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
       "score": 9.0,
       "sent_at": "2026-12-03T09:31:32.692735+00:00"
+    },
+    {
+      "arxiv_id": "2612.04946",
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "score": 10.0,
+      "sent_at": "2026-12-04T16:29:52.428274+00:00"
+    },
+    {
+      "arxiv_id": "2612.00725",
+      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "score": 9.0,
+      "sent_at": "2026-12-04T16:29:52.428292+00:00"
+    },
+    {
+      "arxiv_id": "2611.41659",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "score": 9.0,
+      "sent_at": "2026-12-04T16:29:52.428294+00:00"
+    },
+    {
+      "arxiv_id": "2612.03907",
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "score": 9.0,
+      "sent_at": "2026-12-04T16:29:52.428296+00:00"
+    },
+    {
+      "arxiv_id": "2612.05086",
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "score": 9.0,
+      "sent_at": "2026-12-04T16:29:52.428298+00:00"
     }
   ],
   "posts": []
