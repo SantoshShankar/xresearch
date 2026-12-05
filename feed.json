@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:07:28.424582+00:00",
+  "updated": "2026-12-05T16:39:13.169076+00:00",
   "papers": [
     {
       "arxiv_id": "2611.25403",
@@ -270,6 +270,36 @@
       "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
       "score": 9.0,
       "sent_at": "2026-12-04T16:29:52.428298+00:00"
+    },
+    {
+      "arxiv_id": "2612.06322",
+      "title": "Agentic Geometric Perception",
+      "score": 9.0,
+      "sent_at": "2026-12-05T16:39:12.821438+00:00"
+    },
+    {
+      "arxiv_id": "2612.05524",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "score": 9.0,
+      "sent_at": "2026-12-05T16:39:12.821455+00:00"
+    },
+    {
+      "arxiv_id": "2612.03411",
+      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+      "score": 9.0,
+      "sent_at": "2026-12-05T16:39:12.821458+00:00"
+    },
+    {
+      "arxiv_id": "2612.05163",
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "score": 9.0,
+      "sent_at": "2026-12-05T16:39:12.821459+00:00"
+    },
+    {
+      "arxiv_id": "2612.04357",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "score": 9.0,
+      "sent_at": "2026-12-05T16:39:12.821462+00:00"
     }
   ],
   "posts": []
