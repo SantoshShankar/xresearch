@@ -1,36 +1,6 @@
 {
   "papers": [
     {
-      "arxiv_id": "2611.06918",
-      "title": "From Pixels to Actions - Towards Native Vision-Language-Action Policies",
-      "score": 9.0,
-      "sent_at": "2026-11-05T15:51:55.761374+00:00"
-    },
-    {
-      "arxiv_id": "2611.06728",
-      "title": "Turns Matter: Advancing Streaming Video RL via Turn-Level Credit",
-      "score": 9.0,
-      "sent_at": "2026-11-05T15:51:55.761393+00:00"
-    },
-    {
-      "arxiv_id": "2610.37257",
-      "title": "GameVerse: A Minute-Scale Gameplay Dataset for Long-Horizon Interactive World Modeling",
-      "score": 9.0,
-      "sent_at": "2026-11-05T15:51:55.761397+00:00"
-    },
-    {
-      "arxiv_id": "2611.06910",
-      "title": "FrontierPhysics: Evaluating Agents for End-to-End Physics Research",
-      "score": 9.0,
-      "sent_at": "2026-11-05T15:51:55.761401+00:00"
-    },
-    {
-      "arxiv_id": "2611.06483",
-      "title": "What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?",
-      "score": 9.0,
-      "sent_at": "2026-11-05T15:51:55.761405+00:00"
-    },
-    {
       "arxiv_id": "2611.08449",
       "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding",
       "score": 9.0,
@@ -869,6 +839,36 @@
       "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
       "score": 9.0,
       "sent_at": "2026-12-04T16:29:52.428298+00:00"
+    },
+    {
+      "arxiv_id": "2612.06322",
+      "title": "Agentic Geometric Perception",
+      "score": 9.0,
+      "sent_at": "2026-12-05T16:39:12.821438+00:00"
+    },
+    {
+      "arxiv_id": "2612.05524",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "score": 9.0,
+      "sent_at": "2026-12-05T16:39:12.821455+00:00"
+    },
+    {
+      "arxiv_id": "2612.03411",
+      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+      "score": 9.0,
+      "sent_at": "2026-12-05T16:39:12.821458+00:00"
+    },
+    {
+      "arxiv_id": "2612.05163",
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "score": 9.0,
+      "sent_at": "2026-12-05T16:39:12.821459+00:00"
+    },
+    {
+      "arxiv_id": "2612.04357",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "score": 9.0,
+      "sent_at": "2026-12-05T16:39:12.821462+00:00"
     }
   ],
   "posts": []
