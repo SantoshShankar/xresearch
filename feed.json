@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-06T16:39:43.189498+00:00",
+  "updated": "2026-12-06T20:13:27.658746+00:00",
   "papers": [
-    {
-      "arxiv_id": "2611.34675",
-      "title": "RoboEvo^2: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
-      "score": 10.0,
-      "sent_at": "2026-11-26T17:56:24.985367+00:00"
-    },
-    {
-      "arxiv_id": "2611.34849",
-      "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
-      "score": 9.0,
-      "sent_at": "2026-11-26T17:56:24.985395+00:00"
-    },
-    {
-      "arxiv_id": "2611.34575",
-      "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
-      "score": 9.0,
-      "sent_at": "2026-11-26T17:56:24.985397+00:00"
-    },
-    {
-      "arxiv_id": "2611.34923",
-      "title": "Mixture-of-Loops Transformer",
-      "score": 9.0,
-      "sent_at": "2026-11-26T17:56:24.985399+00:00"
-    },
-    {
-      "arxiv_id": "2611.34237",
-      "title": "VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation",
-      "score": 9.0,
-      "sent_at": "2026-11-26T17:56:24.985401+00:00"
-    },
     {
       "arxiv_id": "2611.34051",
       "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
