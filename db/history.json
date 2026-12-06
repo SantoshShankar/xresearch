@@ -1,36 +1,6 @@
 {
   "papers": [
     {
-      "arxiv_id": "2611.08449",
-      "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding",
-      "score": 9.0,
-      "sent_at": "2026-11-06T15:26:50.520516+00:00"
-    },
-    {
-      "arxiv_id": "2611.04277",
-      "title": "Harness-S: Learning from Sibling Harnesses for Generalizable Agent Training",
-      "score": 9.0,
-      "sent_at": "2026-11-06T15:26:50.520534+00:00"
-    },
-    {
-      "arxiv_id": "2611.00883",
-      "title": "Random Is Almost Enough? Stable and Low-Cost Benchmark Compression via BestRand",
-      "score": 9.0,
-      "sent_at": "2026-11-06T15:26:50.520537+00:00"
-    },
-    {
-      "arxiv_id": "2611.07392",
-      "title": "WeLM-Image: A Unified Image Generation Model towards Visual Intelligence",
-      "score": 9.0,
-      "sent_at": "2026-11-06T15:26:50.520540+00:00"
-    },
-    {
-      "arxiv_id": "2611.06741",
-      "title": "TailSteer: Trajectory-Tail Steering for Drift-Resistant Multi-turn Image Editing",
-      "score": 9.0,
-      "sent_at": "2026-11-06T15:26:50.520544+00:00"
-    },
-    {
       "arxiv_id": "2611.08373",
       "title": "SLA: Scaling Spatial-Language-Action Model via Continual Pre-training",
       "score": 9.0,
@@ -869,6 +839,36 @@
       "title": "Grounded Policy Learning for Computer Use Agents",
       "score": 9.0,
       "sent_at": "2026-12-05T16:39:12.821462+00:00"
+    },
+    {
+      "arxiv_id": "2612.06078",
+      "title": "HealthOpsBench: Administrative Work in Outpatient Neurology",
+      "score": 6.0,
+      "sent_at": "2026-12-06T16:39:42.939249+00:00"
+    },
+    {
+      "arxiv_id": "2612.06015",
+      "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+      "score": 6.0,
+      "sent_at": "2026-12-06T16:39:42.939266+00:00"
+    },
+    {
+      "arxiv_id": "2612.06014",
+      "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
+      "score": 6.0,
+      "sent_at": "2026-12-06T16:39:42.939269+00:00"
+    },
+    {
+      "arxiv_id": "2612.05915",
+      "title": "MESH: Towards Efficient and Accurate Multi-Hop Retrieval of Enterprise Information for Confidential AI Systems",
+      "score": 6.0,
+      "sent_at": "2026-12-06T16:39:42.939272+00:00"
+    },
+    {
+      "arxiv_id": "2612.05877",
+      "title": "Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI",
+      "score": 6.0,
+      "sent_at": "2026-12-06T16:39:42.939276+00:00"
     }
   ],
   "posts": []
