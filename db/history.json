@@ -1,36 +1,6 @@
 {
   "papers": [
     {
-      "arxiv_id": "2611.08373",
-      "title": "SLA: Scaling Spatial-Language-Action Model via Continual Pre-training",
-      "score": 9.0,
-      "sent_at": "2026-11-07T14:27:40.381378+00:00"
-    },
-    {
-      "arxiv_id": "2611.03743",
-      "title": "EvoMemState: Evolving Memory State for Personal Agents",
-      "score": 9.0,
-      "sent_at": "2026-11-07T14:27:40.381398+00:00"
-    },
-    {
-      "arxiv_id": "2611.07854",
-      "title": "Towards Foundation Decision Models: Drex",
-      "score": 9.0,
-      "sent_at": "2026-11-07T14:27:40.381403+00:00"
-    },
-    {
-      "arxiv_id": "2611.04894",
-      "title": "VisSearch-Bench: Evaluating Long Horizon Visual Search in Multimodal Agents",
-      "score": 9.0,
-      "sent_at": "2026-11-07T14:27:40.381407+00:00"
-    },
-    {
-      "arxiv_id": "2611.06817",
-      "title": "Open-HumanScale: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models",
-      "score": 9.0,
-      "sent_at": "2026-11-07T14:27:40.381411+00:00"
-    },
-    {
       "arxiv_id": "2611.08417",
       "title": "Benchmarks as Software: Terminal-Bench and the Case for Continuous Benchmarks",
       "score": 6.0,
@@ -869,6 +839,36 @@
       "title": "Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI",
       "score": 6.0,
       "sent_at": "2026-12-06T16:39:42.939276+00:00"
+    },
+    {
+      "arxiv_id": "2612.04464",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "score": 9.0,
+      "sent_at": "2026-12-07T21:05:30.345005+00:00"
+    },
+    {
+      "arxiv_id": "2612.07395",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "score": 9.0,
+      "sent_at": "2026-12-07T21:05:30.345023+00:00"
+    },
+    {
+      "arxiv_id": "2612.07890",
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "score": 9.0,
+      "sent_at": "2026-12-07T21:05:30.345025+00:00"
+    },
+    {
+      "arxiv_id": "2611.35062",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "score": 9.0,
+      "sent_at": "2026-12-07T21:05:30.345027+00:00"
+    },
+    {
+      "arxiv_id": "2612.07628",
+      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "score": 9.0,
+      "sent_at": "2026-12-07T21:05:30.345030+00:00"
     }
   ],
   "posts": []
