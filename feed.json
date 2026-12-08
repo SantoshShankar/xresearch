@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-08T01:43:03.690952+00:00",
+  "updated": "2026-12-08T17:58:49.921142+00:00",
   "papers": [
-    {
-      "arxiv_id": "2611.34290",
-      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-      "score": 9.0,
-      "sent_at": "2026-11-28T16:27:19.438420+00:00"
-    },
-    {
-      "arxiv_id": "2611.34693",
-      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-      "score": 9.0,
-      "sent_at": "2026-11-28T16:27:19.438452+00:00"
-    },
-    {
-      "arxiv_id": "2611.34852",
-      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-      "score": 9.0,
-      "sent_at": "2026-11-28T16:27:19.438456+00:00"
-    },
-    {
-      "arxiv_id": "2611.32238",
-      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-      "score": 9.0,
-      "sent_at": "2026-11-28T16:27:19.438458+00:00"
-    },
-    {
-      "arxiv_id": "2611.30494",
-      "title": "Revisiting LLMs as Context Engineers",
-      "score": 9.0,
-      "sent_at": "2026-11-28T16:27:19.438461+00:00"
-    },
     {
       "arxiv_id": "2611.34778",
       "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
