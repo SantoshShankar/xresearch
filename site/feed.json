@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:25:39.440939+00:00",
+  "updated": "2026-12-09T22:50:52.942984+00:00",
   "papers": [
     {
       "arxiv_id": "2611.35375",
@@ -240,6 +240,36 @@
       "title": "ManyUp: Multi-View Any Feature Upsampling",
       "score": 9.0,
       "sent_at": "2026-12-08T19:51:30.552490+00:00"
+    },
+    {
+      "arxiv_id": "2612.09310",
+      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "score": 9.0,
+      "sent_at": "2026-12-09T22:50:52.566976+00:00"
+    },
+    {
+      "arxiv_id": "2612.09708",
+      "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+      "score": 9.0,
+      "sent_at": "2026-12-09T22:50:52.566992+00:00"
+    },
+    {
+      "arxiv_id": "2612.11567",
+      "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+      "score": 9.0,
+      "sent_at": "2026-12-09T22:50:52.566996+00:00"
+    },
+    {
+      "arxiv_id": "2612.12838",
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "score": 9.0,
+      "sent_at": "2026-12-09T22:50:52.566998+00:00"
+    },
+    {
+      "arxiv_id": "2612.12517",
+      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+      "score": 9.0,
+      "sent_at": "2026-12-09T22:50:52.567000+00:00"
     }
   ],
   "posts": []
