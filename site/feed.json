@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-09T03:36:03.807073+00:00",
+  "updated": "2026-12-09T20:25:39.440939+00:00",
   "papers": [
-    {
-      "arxiv_id": "2611.34778",
-      "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
-      "score": 6.0,
-      "sent_at": "2026-11-29T16:34:17.704385+00:00"
-    },
-    {
-      "arxiv_id": "2611.34776",
-      "title": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
-      "score": 6.0,
-      "sent_at": "2026-11-29T16:34:17.704401+00:00"
-    },
-    {
-      "arxiv_id": "2611.34617",
-      "title": "Evaluating More with Less: Black-Box Test Selection for AI Agents",
-      "score": 6.0,
-      "sent_at": "2026-11-29T16:34:17.704403+00:00"
-    },
-    {
-      "arxiv_id": "2611.34584",
-      "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-      "score": 6.0,
-      "sent_at": "2026-11-29T16:34:17.704404+00:00"
-    },
-    {
-      "arxiv_id": "2611.34529",
-      "title": "AliceAI-Foundation-80B-A3B-Base",
-      "score": 6.0,
-      "sent_at": "2026-11-29T16:34:17.704406+00:00"
-    },
     {
       "arxiv_id": "2611.35375",
       "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
