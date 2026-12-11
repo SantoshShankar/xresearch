@@ -1,36 +1,6 @@
 {
   "papers": [
     {
-      "arxiv_id": "2611.12806",
-      "title": "Learning Heterogeneous Tactile Representation for General Dexterous Manipulation",
-      "score": 9.0,
-      "sent_at": "2026-11-10T15:52:53.275965+00:00"
-    },
-    {
-      "arxiv_id": "2611.10771",
-      "title": "WorldFoundry: Towards Unified Infrastructure for World Intelligence",
-      "score": 9.0,
-      "sent_at": "2026-11-10T15:52:53.275983+00:00"
-    },
-    {
-      "arxiv_id": "2611.12762",
-      "title": "Sage-Taiyi: A Metacognitive Architecture for Scientific Discovery",
-      "score": 9.0,
-      "sent_at": "2026-11-10T15:52:53.275986+00:00"
-    },
-    {
-      "arxiv_id": "2611.12886",
-      "title": "Reframe: Observation-Aligned Multi-Teacher On-Policy Distillation for Agentic Visual Reasoning",
-      "score": 9.0,
-      "sent_at": "2026-11-10T15:52:53.275988+00:00"
-    },
-    {
-      "arxiv_id": "2610.42148",
-      "title": "Flide: Accelerating Decision Inference with Exact State Forking",
-      "score": 9.0,
-      "sent_at": "2026-11-10T15:52:53.275991+00:00"
-    },
-    {
       "arxiv_id": "2611.14320",
       "title": "Don't Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents",
       "score": 10.0,
@@ -869,6 +839,36 @@
       "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
       "score": 9.0,
       "sent_at": "2026-12-09T22:50:52.567000+00:00"
+    },
+    {
+      "arxiv_id": "2612.13385",
+      "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+      "score": 10.0,
+      "sent_at": "2026-12-11T00:47:44.199359+00:00"
+    },
+    {
+      "arxiv_id": "2612.11844",
+      "title": "Coding2Anything",
+      "score": 9.0,
+      "sent_at": "2026-12-11T00:47:44.199376+00:00"
+    },
+    {
+      "arxiv_id": "2612.11463",
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "score": 9.0,
+      "sent_at": "2026-12-11T00:47:44.199378+00:00"
+    },
+    {
+      "arxiv_id": "2612.13820",
+      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+      "score": 9.0,
+      "sent_at": "2026-12-11T00:47:44.199380+00:00"
+    },
+    {
+      "arxiv_id": "2612.15097",
+      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "score": 9.0,
+      "sent_at": "2026-12-11T00:47:44.199382+00:00"
     }
   ],
   "posts": []
