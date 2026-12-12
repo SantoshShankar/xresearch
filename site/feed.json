@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:54:39.103263+00:00",
+  "updated": "2026-12-12T23:27:22.128160+00:00",
   "papers": [
     {
       "arxiv_id": "2612.03216",
@@ -270,6 +270,36 @@
       "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
       "score": 9.0,
       "sent_at": "2026-12-12T00:54:54.600215+00:00"
+    },
+    {
+      "arxiv_id": "2612.15464",
+      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+      "score": 9.0,
+      "sent_at": "2026-12-12T23:27:21.794016+00:00"
+    },
+    {
+      "arxiv_id": "2612.15910",
+      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+      "score": 9.0,
+      "sent_at": "2026-12-12T23:27:21.794036+00:00"
+    },
+    {
+      "arxiv_id": "2612.16918",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "score": 9.0,
+      "sent_at": "2026-12-12T23:27:21.794039+00:00"
+    },
+    {
+      "arxiv_id": "2612.17346",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "score": 9.0,
+      "sent_at": "2026-12-12T23:27:21.794042+00:00"
+    },
+    {
+      "arxiv_id": "2612.15230",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "score": 9.0,
+      "sent_at": "2026-12-12T23:27:21.794045+00:00"
     }
   ],
   "posts": []
