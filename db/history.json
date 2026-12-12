@@ -1,36 +1,6 @@
 {
   "papers": [
     {
-      "arxiv_id": "2611.14320",
-      "title": "Don't Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents",
-      "score": 10.0,
-      "sent_at": "2026-11-11T15:40:26.495760+00:00"
-    },
-    {
-      "arxiv_id": "2611.14210",
-      "title": "Tree-Ising: Repairing Language Models with Bit-Level Ising Edits",
-      "score": 9.0,
-      "sent_at": "2026-11-11T15:40:26.495776+00:00"
-    },
-    {
-      "arxiv_id": "2611.12885",
-      "title": "World In-Context Learning for Agentic Robot Manipulation",
-      "score": 9.0,
-      "sent_at": "2026-11-11T15:40:26.495781+00:00"
-    },
-    {
-      "arxiv_id": "2611.14033",
-      "title": "Few-Step Streaming Video Generation via Condition Shifting",
-      "score": 9.0,
-      "sent_at": "2026-11-11T15:40:26.495786+00:00"
-    },
-    {
-      "arxiv_id": "2611.12426",
-      "title": "dNaViT: Discrete Codes are General-Purpose Visual Representations",
-      "score": 9.0,
-      "sent_at": "2026-11-11T15:40:26.495789+00:00"
-    },
-    {
       "arxiv_id": "2611.13410",
       "title": "SteerDistill: Quantizing LLM Agents via Closed-Loop Teacher Steering",
       "score": 10.0,
@@ -869,6 +839,36 @@
       "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
       "score": 9.0,
       "sent_at": "2026-12-11T00:47:44.199382+00:00"
+    },
+    {
+      "arxiv_id": "2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "score": 10.0,
+      "sent_at": "2026-12-12T00:54:54.600195+00:00"
+    },
+    {
+      "arxiv_id": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "score": 9.0,
+      "sent_at": "2026-12-12T00:54:54.600209+00:00"
+    },
+    {
+      "arxiv_id": "2612.14777",
+      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "score": 9.0,
+      "sent_at": "2026-12-12T00:54:54.600211+00:00"
+    },
+    {
+      "arxiv_id": "2612.17246",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "score": 9.0,
+      "sent_at": "2026-12-12T00:54:54.600213+00:00"
+    },
+    {
+      "arxiv_id": "2612.15631",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "score": 9.0,
+      "sent_at": "2026-12-12T00:54:54.600215+00:00"
     }
   ],
   "posts": []
