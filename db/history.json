@@ -1,36 +1,6 @@
 {
   "papers": [
     {
-      "arxiv_id": "2611.16409",
-      "title": "Experience-Handoff Reinforcement Learning for Recursive Self-Improvement",
-      "score": 10.0,
-      "sent_at": "2026-11-13T15:45:33.587243+00:00"
-    },
-    {
-      "arxiv_id": "2611.15777",
-      "title": "SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models",
-      "score": 9.0,
-      "sent_at": "2026-11-13T15:45:33.587262+00:00"
-    },
-    {
-      "arxiv_id": "2611.14815",
-      "title": "BirdDreams: Joint Perspective and BEV Video Generation for a Plausible, Reactive Driving World Model",
-      "score": 9.0,
-      "sent_at": "2026-11-13T15:45:33.587265+00:00"
-    },
-    {
-      "arxiv_id": "2611.13004",
-      "title": "G-STAR: Group-Scaled Token Capacity for Deeply Compressed Autoregressive Generation",
-      "score": 9.0,
-      "sent_at": "2026-11-13T15:45:33.587267+00:00"
-    },
-    {
-      "arxiv_id": "2611.15131",
-      "title": "Duo: A Reciprocal World Model for Full-Duplex Interaction",
-      "score": 9.0,
-      "sent_at": "2026-11-13T15:45:33.587269+00:00"
-    },
-    {
       "arxiv_id": "2611.16748",
       "title": "PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models",
       "score": 9.0,
@@ -869,6 +839,36 @@
       "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
       "score": 9.0,
       "sent_at": "2026-12-12T23:27:21.794045+00:00"
+    },
+    {
+      "arxiv_id": "2612.17087",
+      "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+      "score": 6.0,
+      "sent_at": "2026-12-13T23:16:52.026991+00:00"
+    },
+    {
+      "arxiv_id": "2612.16865",
+      "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+      "score": 6.0,
+      "sent_at": "2026-12-13T23:16:52.027010+00:00"
+    },
+    {
+      "arxiv_id": "2612.16829",
+      "title": "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness",
+      "score": 6.0,
+      "sent_at": "2026-12-13T23:16:52.027012+00:00"
+    },
+    {
+      "arxiv_id": "2612.16825",
+      "title": "SportsMM: A Sports Multimodal Understanding Benchmark with Controller-Augmented Reasoning Agent",
+      "score": 6.0,
+      "sent_at": "2026-12-13T23:16:52.027015+00:00"
+    },
+    {
+      "arxiv_id": "2612.16603",
+      "title": "PicoVMs: Agent Environments as Deterministic State Machines",
+      "score": 6.0,
+      "sent_at": "2026-12-13T23:16:52.027018+00:00"
     }
   ],
   "posts": []
