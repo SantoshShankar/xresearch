@@ -1,36 +1,6 @@
 {
   "papers": [
     {
-      "arxiv_id": "2611.16748",
-      "title": "PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models",
-      "score": 9.0,
-      "sent_at": "2026-11-14T14:35:11.897132+00:00"
-    },
-    {
-      "arxiv_id": "2611.15844",
-      "title": "Open Vision Banana: A Fully Open Recipe for Generative Visual Perception",
-      "score": 9.0,
-      "sent_at": "2026-11-14T14:35:11.897149+00:00"
-    },
-    {
-      "arxiv_id": "2611.17167",
-      "title": "Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents",
-      "score": 9.0,
-      "sent_at": "2026-11-14T14:35:11.897151+00:00"
-    },
-    {
-      "arxiv_id": "2611.05984",
-      "title": "On the Design of Hyper-Connections: Simplification, Stability, and Scalability",
-      "score": 9.0,
-      "sent_at": "2026-11-14T14:35:11.897153+00:00"
-    },
-    {
-      "arxiv_id": "2611.17060",
-      "title": "Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors",
-      "score": 9.0,
-      "sent_at": "2026-11-14T14:35:11.897156+00:00"
-    },
-    {
       "arxiv_id": "2611.17114",
       "title": "Designing Institutions for Autonomous AI",
       "score": 6.0,
@@ -869,6 +839,36 @@
       "title": "PicoVMs: Agent Environments as Deterministic State Machines",
       "score": 6.0,
       "sent_at": "2026-12-13T23:16:52.027018+00:00"
+    },
+    {
+      "arxiv_id": "2612.18501",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "score": 10.0,
+      "sent_at": "2026-12-15T04:09:41.782122+00:00"
+    },
+    {
+      "arxiv_id": "2612.20313",
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "score": 9.0,
+      "sent_at": "2026-12-15T04:09:41.782139+00:00"
+    },
+    {
+      "arxiv_id": "2612.19038",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "score": 9.0,
+      "sent_at": "2026-12-15T04:09:41.782142+00:00"
+    },
+    {
+      "arxiv_id": "2612.19433",
+      "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+      "score": 9.0,
+      "sent_at": "2026-12-15T04:09:41.782145+00:00"
+    },
+    {
+      "arxiv_id": "2612.17324",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "score": 9.0,
+      "sent_at": "2026-12-15T04:09:41.782148+00:00"
     }
   ],
   "posts": []
