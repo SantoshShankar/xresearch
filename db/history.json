@@ -1,36 +1,6 @@
 {
   "papers": [
     {
-      "arxiv_id": "2611.17820",
-      "title": "Aligning AI Teams",
-      "score": 10.0,
-      "sent_at": "2026-11-16T17:35:05.305715+00:00"
-    },
-    {
-      "arxiv_id": "2611.17955",
-      "title": "WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents",
-      "score": 10.0,
-      "sent_at": "2026-11-16T17:35:05.305732+00:00"
-    },
-    {
-      "arxiv_id": "2611.17440",
-      "title": "Interpreting Coding Agents Through Their Behavioral Trajectories",
-      "score": 10.0,
-      "sent_at": "2026-11-16T17:35:05.305735+00:00"
-    },
-    {
-      "arxiv_id": "2611.18359",
-      "title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
-      "score": 9.0,
-      "sent_at": "2026-11-16T17:35:05.305738+00:00"
-    },
-    {
-      "arxiv_id": "2611.18397",
-      "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
-      "score": 9.0,
-      "sent_at": "2026-11-16T17:35:05.305741+00:00"
-    },
-    {
       "arxiv_id": "2611.21607",
       "title": "ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters",
       "score": 10.0,
@@ -869,6 +839,36 @@
       "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
       "score": 9.0,
       "sent_at": "2026-12-16T03:17:23.986361+00:00"
+    },
+    {
+      "arxiv_id": "2612.22573",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "score": 9.0,
+      "sent_at": "2026-12-16T18:29:26.083201+00:00"
+    },
+    {
+      "arxiv_id": "2612.22951",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "score": 9.0,
+      "sent_at": "2026-12-16T18:29:26.083217+00:00"
+    },
+    {
+      "arxiv_id": "2612.11004",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "score": 9.0,
+      "sent_at": "2026-12-16T18:29:26.083219+00:00"
+    },
+    {
+      "arxiv_id": "2612.21257",
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "score": 9.0,
+      "sent_at": "2026-12-16T18:29:26.083221+00:00"
+    },
+    {
+      "arxiv_id": "2612.24800",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "score": 9.0,
+      "sent_at": "2026-12-16T18:29:26.083223+00:00"
     }
   ],
   "posts": []
