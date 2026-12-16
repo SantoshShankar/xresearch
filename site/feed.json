@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-15T09:54:35.806035+00:00",
+  "updated": "2026-12-16T03:17:24.309516+00:00",
   "papers": [
-    {
-      "arxiv_id": "2612.06322",
-      "title": "Agentic Geometric Perception",
-      "score": 9.0,
-      "sent_at": "2026-12-05T16:39:12.821438+00:00"
-    },
-    {
-      "arxiv_id": "2612.05524",
-      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-      "score": 9.0,
-      "sent_at": "2026-12-05T16:39:12.821455+00:00"
-    },
-    {
-      "arxiv_id": "2612.03411",
-      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
-      "score": 9.0,
-      "sent_at": "2026-12-05T16:39:12.821458+00:00"
-    },
-    {
-      "arxiv_id": "2612.05163",
-      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "score": 9.0,
-      "sent_at": "2026-12-05T16:39:12.821459+00:00"
-    },
-    {
-      "arxiv_id": "2612.04357",
-      "title": "Grounded Policy Learning for Computer Use Agents",
-      "score": 9.0,
-      "sent_at": "2026-12-05T16:39:12.821462+00:00"
-    },
     {
       "arxiv_id": "2612.06078",
       "title": "HealthOpsBench: Administrative Work in Outpatient Neurology",
@@ -300,6 +270,36 @@
       "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
       "score": 9.0,
       "sent_at": "2026-12-15T04:09:41.782148+00:00"
+    },
+    {
+      "arxiv_id": "2612.21487",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "score": 9.0,
+      "sent_at": "2026-12-16T03:17:23.986340+00:00"
+    },
+    {
+      "arxiv_id": "2612.21728",
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "score": 9.0,
+      "sent_at": "2026-12-16T03:17:23.986355+00:00"
+    },
+    {
+      "arxiv_id": "2612.18082",
+      "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+      "score": 9.0,
+      "sent_at": "2026-12-16T03:17:23.986357+00:00"
+    },
+    {
+      "arxiv_id": "2612.22396",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "score": 9.0,
+      "sent_at": "2026-12-16T03:17:23.986358+00:00"
+    },
+    {
+      "arxiv_id": "2612.22942",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "score": 9.0,
+      "sent_at": "2026-12-16T03:17:23.986361+00:00"
     }
   ],
   "posts": []

@@ -1,36 +1,6 @@
 {
   "papers": [
     {
-      "arxiv_id": "2611.17114",
-      "title": "Designing Institutions for Autonomous AI",
-      "score": 6.0,
-      "sent_at": "2026-11-15T15:02:59.587132+00:00"
-    },
-    {
-      "arxiv_id": "2611.16991",
-      "title": "AnalogLayoutWorld: An Open Benchmark for Agentic Analog Layout Design",
-      "score": 6.0,
-      "sent_at": "2026-11-15T15:02:59.587147+00:00"
-    },
-    {
-      "arxiv_id": "2611.16861",
-      "title": "Visual Cipher Bench: Benchmarking LLM Agents on Long-Horizon Visual Reasoning",
-      "score": 6.0,
-      "sent_at": "2026-11-15T15:02:59.587150+00:00"
-    },
-    {
-      "arxiv_id": "2611.16726",
-      "title": "From Data to Wisdom: Rethinking AI Through an Epistemic Lens",
-      "score": 6.0,
-      "sent_at": "2026-11-15T15:02:59.587153+00:00"
-    },
-    {
-      "arxiv_id": "2611.16082",
-      "title": "Gradient-Aware AI Agents for Autonomous Turbulence Model Discovery via Differentiable CFD",
-      "score": 6.0,
-      "sent_at": "2026-11-15T15:02:59.587157+00:00"
-    },
-    {
       "arxiv_id": "2611.17820",
       "title": "Aligning AI Teams",
       "score": 10.0,
@@ -869,6 +839,36 @@
       "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
       "score": 9.0,
       "sent_at": "2026-12-15T04:09:41.782148+00:00"
+    },
+    {
+      "arxiv_id": "2612.21487",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "score": 9.0,
+      "sent_at": "2026-12-16T03:17:23.986340+00:00"
+    },
+    {
+      "arxiv_id": "2612.21728",
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "score": 9.0,
+      "sent_at": "2026-12-16T03:17:23.986355+00:00"
+    },
+    {
+      "arxiv_id": "2612.18082",
+      "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+      "score": 9.0,
+      "sent_at": "2026-12-16T03:17:23.986357+00:00"
+    },
+    {
+      "arxiv_id": "2612.22396",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "score": 9.0,
+      "sent_at": "2026-12-16T03:17:23.986358+00:00"
+    },
+    {
+      "arxiv_id": "2612.22942",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "score": 9.0,
+      "sent_at": "2026-12-16T03:17:23.986361+00:00"
     }
   ],
   "posts": []
