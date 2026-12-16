@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:57:35.471604+00:00",
+  "updated": "2026-12-16T18:29:26.305131+00:00",
   "papers": [
     {
       "arxiv_id": "2612.04464",
@@ -270,6 +270,36 @@
       "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
       "score": 9.0,
       "sent_at": "2026-12-16T03:17:23.986361+00:00"
+    },
+    {
+      "arxiv_id": "2612.22573",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "score": 9.0,
+      "sent_at": "2026-12-16T18:29:26.083201+00:00"
+    },
+    {
+      "arxiv_id": "2612.22951",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "score": 9.0,
+      "sent_at": "2026-12-16T18:29:26.083217+00:00"
+    },
+    {
+      "arxiv_id": "2612.11004",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "score": 9.0,
+      "sent_at": "2026-12-16T18:29:26.083219+00:00"
+    },
+    {
+      "arxiv_id": "2612.21257",
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "score": 9.0,
+      "sent_at": "2026-12-16T18:29:26.083221+00:00"
+    },
+    {
+      "arxiv_id": "2612.24800",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "score": 9.0,
+      "sent_at": "2026-12-16T18:29:26.083223+00:00"
     }
   ],
   "posts": []
