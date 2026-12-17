@@ -869,6 +869,36 @@
       "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
       "score": 9.0,
       "sent_at": "2026-12-16T18:29:26.083223+00:00"
+    },
+    {
+      "arxiv_id": "2612.25663",
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "score": 10.0,
+      "sent_at": "2026-12-17T14:42:53.284915+00:00"
+    },
+    {
+      "arxiv_id": "2612.21936",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "score": 9.0,
+      "sent_at": "2026-12-17T14:42:53.284933+00:00"
+    },
+    {
+      "arxiv_id": "2612.11568",
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "score": 9.0,
+      "sent_at": "2026-12-17T14:42:53.284935+00:00"
+    },
+    {
+      "arxiv_id": "2612.25958",
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "score": 9.0,
+      "sent_at": "2026-12-17T14:42:53.284937+00:00"
+    },
+    {
+      "arxiv_id": "2612.26075",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "score": 9.0,
+      "sent_at": "2026-12-17T14:42:53.284940+00:00"
     }
   ],
   "posts": []
