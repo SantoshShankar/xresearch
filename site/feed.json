@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:22:30.386005+00:00",
+  "updated": "2026-12-18T14:28:52.026421+00:00",
   "papers": [
     {
       "arxiv_id": "2612.05429",
@@ -300,6 +300,36 @@
       "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
       "score": 9.0,
       "sent_at": "2026-12-17T14:42:53.284940+00:00"
+    },
+    {
+      "arxiv_id": "2612.23279",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "score": 9.0,
+      "sent_at": "2026-12-18T14:28:51.788976+00:00"
+    },
+    {
+      "arxiv_id": "2612.29160",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "score": 9.0,
+      "sent_at": "2026-12-18T14:28:51.788993+00:00"
+    },
+    {
+      "arxiv_id": "2612.29238",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "score": 9.0,
+      "sent_at": "2026-12-18T14:28:51.788996+00:00"
+    },
+    {
+      "arxiv_id": "2612.27404",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "score": 9.0,
+      "sent_at": "2026-12-18T14:28:51.788998+00:00"
+    },
+    {
+      "arxiv_id": "2612.29132",
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "score": 9.0,
+      "sent_at": "2026-12-18T14:28:51.789001+00:00"
     }
   ],
   "posts": []
