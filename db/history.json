@@ -869,6 +869,36 @@
       "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
       "score": 9.0,
       "sent_at": "2026-12-18T14:28:51.789001+00:00"
+    },
+    {
+      "arxiv_id": "2612.28817",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "score": 9.0,
+      "sent_at": "2026-12-19T13:40:33.882879+00:00"
+    },
+    {
+      "arxiv_id": "2612.29408",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "score": 9.0,
+      "sent_at": "2026-12-19T13:40:33.882889+00:00"
+    },
+    {
+      "arxiv_id": "2612.29005",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "score": 9.0,
+      "sent_at": "2026-12-19T13:40:33.882892+00:00"
+    },
+    {
+      "arxiv_id": "2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "score": 9.0,
+      "sent_at": "2026-12-19T13:40:33.882893+00:00"
+    },
+    {
+      "arxiv_id": "2612.25628",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "score": 9.0,
+      "sent_at": "2026-12-19T13:40:33.882896+00:00"
     }
   ],
   "posts": []
