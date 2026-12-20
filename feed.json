@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:53:40.078482+00:00",
+  "updated": "2026-12-20T13:53:04.168249+00:00",
   "papers": [
     {
       "arxiv_id": "2612.13385",
@@ -300,6 +300,36 @@
       "title": "FEAL: The First Exam for Agentic Laboratories",
       "score": 9.0,
       "sent_at": "2026-12-19T13:40:33.882896+00:00"
+    },
+    {
+      "arxiv_id": "2612.29395",
+      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+      "score": 6.0,
+      "sent_at": "2026-12-20T13:53:03.969083+00:00"
+    },
+    {
+      "arxiv_id": "2612.28604",
+      "title": "Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation",
+      "score": 6.0,
+      "sent_at": "2026-12-20T13:53:03.969097+00:00"
+    },
+    {
+      "arxiv_id": "2612.28226",
+      "title": "LOKI: Debate Network Safety via Local Kernels",
+      "score": 6.0,
+      "sent_at": "2026-12-20T13:53:03.969099+00:00"
+    },
+    {
+      "arxiv_id": "2612.27710",
+      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+      "score": 6.0,
+      "sent_at": "2026-12-20T13:53:03.969100+00:00"
+    },
+    {
+      "arxiv_id": "2612.27502",
+      "title": "Ashby-Tight Neuralese: Capacity Bounds, Spectral Tomography, and Provable Oversight for Multi-Agent Communication",
+      "score": 6.0,
+      "sent_at": "2026-12-20T13:53:03.969103+00:00"
     }
   ],
   "posts": []
