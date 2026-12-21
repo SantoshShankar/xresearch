@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-20T21:21:38.360243+00:00",
+  "updated": "2026-12-21T04:58:56.707075+00:00",
   "papers": [
-    {
-      "arxiv_id": "2612.13385",
-      "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
-      "score": 10.0,
-      "sent_at": "2026-12-11T00:47:44.199359+00:00"
-    },
-    {
-      "arxiv_id": "2612.11844",
-      "title": "Coding2Anything",
-      "score": 9.0,
-      "sent_at": "2026-12-11T00:47:44.199376+00:00"
-    },
-    {
-      "arxiv_id": "2612.11463",
-      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
-      "score": 9.0,
-      "sent_at": "2026-12-11T00:47:44.199378+00:00"
-    },
-    {
-      "arxiv_id": "2612.13820",
-      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-      "score": 9.0,
-      "sent_at": "2026-12-11T00:47:44.199380+00:00"
-    },
-    {
-      "arxiv_id": "2612.15097",
-      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-      "score": 9.0,
-      "sent_at": "2026-12-11T00:47:44.199382+00:00"
-    },
     {
       "arxiv_id": "2612.17172",
       "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
