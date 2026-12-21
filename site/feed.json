@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:46:26.520040+00:00",
+  "updated": "2026-12-21T17:20:26.123668+00:00",
   "papers": [
     {
       "arxiv_id": "2612.17172",
@@ -300,6 +300,36 @@
       "title": "Ashby-Tight Neuralese: Capacity Bounds, Spectral Tomography, and Provable Oversight for Multi-Agent Communication",
       "score": 6.0,
       "sent_at": "2026-12-20T13:53:03.969103+00:00"
+    },
+    {
+      "arxiv_id": "2612.31328",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "score": 10.0,
+      "sent_at": "2026-12-21T17:20:25.735261+00:00"
+    },
+    {
+      "arxiv_id": "2612.12272",
+      "title": "Demystifying Thinking With Images",
+      "score": 9.0,
+      "sent_at": "2026-12-21T17:20:25.735278+00:00"
+    },
+    {
+      "arxiv_id": "2612.31363",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "score": 9.0,
+      "sent_at": "2026-12-21T17:20:25.735281+00:00"
+    },
+    {
+      "arxiv_id": "2612.19990",
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "score": 9.0,
+      "sent_at": "2026-12-21T17:20:25.735284+00:00"
+    },
+    {
+      "arxiv_id": "2612.10994",
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "score": 9.0,
+      "sent_at": "2026-12-21T17:20:25.735287+00:00"
     }
   ],
   "posts": []

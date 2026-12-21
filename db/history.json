@@ -1,36 +1,6 @@
 {
   "papers": [
     {
-      "arxiv_id": "2611.26629",
-      "title": "Posterior Matching Distillation",
-      "score": 9.0,
-      "sent_at": "2026-11-21T15:42:24.231205+00:00"
-    },
-    {
-      "arxiv_id": "2611.26595",
-      "title": "Coda-DaVinci: Reimagining Video Generation with Code2Video",
-      "score": 9.0,
-      "sent_at": "2026-11-21T15:42:24.231220+00:00"
-    },
-    {
-      "arxiv_id": "2611.26603",
-      "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
-      "score": 9.0,
-      "sent_at": "2026-11-21T15:42:24.231224+00:00"
-    },
-    {
-      "arxiv_id": "2611.26380",
-      "title": "EgoCaptioner: Towards Comprehensive and Fine-Grained Egocentric Video Captioning",
-      "score": 9.0,
-      "sent_at": "2026-11-21T15:42:24.231226+00:00"
-    },
-    {
-      "arxiv_id": "2611.26073",
-      "title": "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators",
-      "score": 9.0,
-      "sent_at": "2026-11-21T15:42:24.231229+00:00"
-    },
-    {
       "arxiv_id": "2611.26517",
       "title": "From Seed to BLOOM: Autonomously Growing a Better Out-of-Order Core",
       "score": 6.0,
@@ -869,6 +839,36 @@
       "title": "Ashby-Tight Neuralese: Capacity Bounds, Spectral Tomography, and Provable Oversight for Multi-Agent Communication",
       "score": 6.0,
       "sent_at": "2026-12-20T13:53:03.969103+00:00"
+    },
+    {
+      "arxiv_id": "2612.31328",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "score": 10.0,
+      "sent_at": "2026-12-21T17:20:25.735261+00:00"
+    },
+    {
+      "arxiv_id": "2612.12272",
+      "title": "Demystifying Thinking With Images",
+      "score": 9.0,
+      "sent_at": "2026-12-21T17:20:25.735278+00:00"
+    },
+    {
+      "arxiv_id": "2612.31363",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "score": 9.0,
+      "sent_at": "2026-12-21T17:20:25.735281+00:00"
+    },
+    {
+      "arxiv_id": "2612.19990",
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "score": 9.0,
+      "sent_at": "2026-12-21T17:20:25.735284+00:00"
+    },
+    {
+      "arxiv_id": "2612.10994",
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "score": 9.0,
+      "sent_at": "2026-12-21T17:20:25.735287+00:00"
     }
   ],
   "posts": []
