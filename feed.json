@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-22T00:18:17.056522+00:00",
+  "updated": "2026-12-22T13:47:00.933198+00:00",
   "papers": [
-    {
-      "arxiv_id": "2612.17172",
-      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-      "score": 10.0,
-      "sent_at": "2026-12-12T00:54:54.600195+00:00"
-    },
-    {
-      "arxiv_id": "2612.17181",
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "score": 9.0,
-      "sent_at": "2026-12-12T00:54:54.600209+00:00"
-    },
-    {
-      "arxiv_id": "2612.14777",
-      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
-      "score": 9.0,
-      "sent_at": "2026-12-12T00:54:54.600211+00:00"
-    },
-    {
-      "arxiv_id": "2612.17246",
-      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
-      "score": 9.0,
-      "sent_at": "2026-12-12T00:54:54.600213+00:00"
-    },
-    {
-      "arxiv_id": "2612.15631",
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "score": 9.0,
-      "sent_at": "2026-12-12T00:54:54.600215+00:00"
-    },
     {
       "arxiv_id": "2612.15464",
       "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
