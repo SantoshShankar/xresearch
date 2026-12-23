@@ -869,6 +869,36 @@
       "title": "Keep Moving, Robot",
       "score": 9.0,
       "sent_at": "2026-12-22T15:22:10.410064+00:00"
+    },
+    {
+      "arxiv_id": "2612.35428",
+      "title": "Intellect-4",
+      "score": 10.0,
+      "sent_at": "2026-12-23T15:18:20.923233+00:00"
+    },
+    {
+      "arxiv_id": "2612.36899",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "score": 9.0,
+      "sent_at": "2026-12-23T15:18:20.923248+00:00"
+    },
+    {
+      "arxiv_id": "2612.35593",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "score": 9.0,
+      "sent_at": "2026-12-23T15:18:20.923250+00:00"
+    },
+    {
+      "arxiv_id": "2612.35514",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "score": 9.0,
+      "sent_at": "2026-12-23T15:18:20.923252+00:00"
+    },
+    {
+      "arxiv_id": "2612.30173",
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "score": 9.0,
+      "sent_at": "2026-12-23T15:18:20.923255+00:00"
     }
   ],
   "posts": []
