@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-23T22:45:22.116635+00:00",
+  "updated": "2026-12-24T05:42:05.086082+00:00",
   "papers": [
-    {
-      "arxiv_id": "2612.17087",
-      "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
-      "score": 6.0,
-      "sent_at": "2026-12-13T23:16:52.026991+00:00"
-    },
-    {
-      "arxiv_id": "2612.16865",
-      "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
-      "score": 6.0,
-      "sent_at": "2026-12-13T23:16:52.027010+00:00"
-    },
-    {
-      "arxiv_id": "2612.16829",
-      "title": "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness",
-      "score": 6.0,
-      "sent_at": "2026-12-13T23:16:52.027012+00:00"
-    },
-    {
-      "arxiv_id": "2612.16825",
-      "title": "SportsMM: A Sports Multimodal Understanding Benchmark with Controller-Augmented Reasoning Agent",
-      "score": 6.0,
-      "sent_at": "2026-12-13T23:16:52.027015+00:00"
-    },
-    {
-      "arxiv_id": "2612.16603",
-      "title": "PicoVMs: Agent Environments as Deterministic State Machines",
-      "score": 6.0,
-      "sent_at": "2026-12-13T23:16:52.027018+00:00"
-    },
     {
       "arxiv_id": "2612.18501",
       "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
