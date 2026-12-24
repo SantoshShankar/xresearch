@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:36:35.048866+00:00",
+  "updated": "2026-12-24T15:10:56.621872+00:00",
   "papers": [
     {
       "arxiv_id": "2612.18501",
@@ -300,6 +300,36 @@
       "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
       "score": 9.0,
       "sent_at": "2026-12-23T15:18:20.923255+00:00"
+    },
+    {
+      "arxiv_id": "2612.37536",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "score": 9.0,
+      "sent_at": "2026-12-24T15:10:56.353331+00:00"
+    },
+    {
+      "arxiv_id": "2612.39766",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "score": 9.0,
+      "sent_at": "2026-12-24T15:10:56.353345+00:00"
+    },
+    {
+      "arxiv_id": "2612.37079",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "score": 9.0,
+      "sent_at": "2026-12-24T15:10:56.353348+00:00"
+    },
+    {
+      "arxiv_id": "2612.32044",
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "score": 9.0,
+      "sent_at": "2026-12-24T15:10:56.353350+00:00"
+    },
+    {
+      "arxiv_id": "2612.39625",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "score": 9.0,
+      "sent_at": "2026-12-24T15:10:56.353354+00:00"
     }
   ],
   "posts": []
