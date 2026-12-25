@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-24T22:39:29.310481+00:00",
+  "updated": "2026-12-25T05:32:24.522840+00:00",
   "papers": [
-    {
-      "arxiv_id": "2612.18501",
-      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-      "score": 10.0,
-      "sent_at": "2026-12-15T04:09:41.782122+00:00"
-    },
-    {
-      "arxiv_id": "2612.20313",
-      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
-      "score": 9.0,
-      "sent_at": "2026-12-15T04:09:41.782139+00:00"
-    },
-    {
-      "arxiv_id": "2612.19038",
-      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-      "score": 9.0,
-      "sent_at": "2026-12-15T04:09:41.782142+00:00"
-    },
-    {
-      "arxiv_id": "2612.19433",
-      "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
-      "score": 9.0,
-      "sent_at": "2026-12-15T04:09:41.782145+00:00"
-    },
-    {
-      "arxiv_id": "2612.17324",
-      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-      "score": 9.0,
-      "sent_at": "2026-12-15T04:09:41.782148+00:00"
-    },
     {
       "arxiv_id": "2612.21487",
       "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
