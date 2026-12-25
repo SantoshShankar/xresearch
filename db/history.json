@@ -869,6 +869,36 @@
       "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
       "score": 9.0,
       "sent_at": "2026-12-24T15:10:56.353354+00:00"
+    },
+    {
+      "arxiv_id": "2612.31967",
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "score": 9.0,
+      "sent_at": "2026-12-25T15:17:38.574781+00:00"
+    },
+    {
+      "arxiv_id": "2612.32186",
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "score": 9.0,
+      "sent_at": "2026-12-25T15:17:38.574797+00:00"
+    },
+    {
+      "arxiv_id": "2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "score": 9.0,
+      "sent_at": "2026-12-25T15:17:38.574800+00:00"
+    },
+    {
+      "arxiv_id": "2612.39353",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "score": 9.0,
+      "sent_at": "2026-12-25T15:17:38.574803+00:00"
+    },
+    {
+      "arxiv_id": "2612.39578",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "score": 9.0,
+      "sent_at": "2026-12-25T15:17:38.574807+00:00"
     }
   ],
   "posts": []
