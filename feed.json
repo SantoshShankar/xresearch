@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:45:17.663033+00:00",
+  "updated": "2026-12-26T14:30:49.838938+00:00",
   "papers": [
     {
       "arxiv_id": "2612.22573",
@@ -300,6 +300,36 @@
       "title": "WorldVerse: Any Views To Compose, One World To Traverse",
       "score": 9.0,
       "sent_at": "2026-12-25T15:17:38.574807+00:00"
+    },
+    {
+      "arxiv_id": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "score": 9.0,
+      "sent_at": "2026-12-26T14:30:49.631218+00:00"
+    },
+    {
+      "arxiv_id": "2612.35524",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "score": 9.0,
+      "sent_at": "2026-12-26T14:30:49.631230+00:00"
+    },
+    {
+      "arxiv_id": "2612.41368",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "score": 9.0,
+      "sent_at": "2026-12-26T14:30:49.631232+00:00"
+    },
+    {
+      "arxiv_id": "2612.38897",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "score": 9.0,
+      "sent_at": "2026-12-26T14:30:49.631234+00:00"
+    },
+    {
+      "arxiv_id": "2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "score": 9.0,
+      "sent_at": "2026-12-26T14:30:49.631238+00:00"
     }
   ],
   "posts": []
