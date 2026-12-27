@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-27T12:56:46.331322+00:00",
+  "updated": "2026-12-27T14:55:27.576196+00:00",
   "papers": [
-    {
-      "arxiv_id": "2612.25663",
-      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
-      "score": 10.0,
-      "sent_at": "2026-12-17T14:42:53.284915+00:00"
-    },
-    {
-      "arxiv_id": "2612.21936",
-      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-      "score": 9.0,
-      "sent_at": "2026-12-17T14:42:53.284933+00:00"
-    },
-    {
-      "arxiv_id": "2612.11568",
-      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-      "score": 9.0,
-      "sent_at": "2026-12-17T14:42:53.284935+00:00"
-    },
-    {
-      "arxiv_id": "2612.25958",
-      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-      "score": 9.0,
-      "sent_at": "2026-12-17T14:42:53.284937+00:00"
-    },
-    {
-      "arxiv_id": "2612.26075",
-      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-      "score": 9.0,
-      "sent_at": "2026-12-17T14:42:53.284940+00:00"
-    },
     {
       "arxiv_id": "2612.23279",
       "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
@@ -300,6 +270,36 @@
       "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
       "score": 9.0,
       "sent_at": "2026-12-26T14:30:49.631238+00:00"
+    },
+    {
+      "arxiv_id": "2612.41020",
+      "title": "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty",
+      "score": 6.0,
+      "sent_at": "2026-12-27T14:55:27.120935+00:00"
+    },
+    {
+      "arxiv_id": "2612.40707",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "score": 6.0,
+      "sent_at": "2026-12-27T14:55:27.120949+00:00"
+    },
+    {
+      "arxiv_id": "2612.40340",
+      "title": "Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design",
+      "score": 6.0,
+      "sent_at": "2026-12-27T14:55:27.120951+00:00"
+    },
+    {
+      "arxiv_id": "2612.40308",
+      "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+      "score": 6.0,
+      "sent_at": "2026-12-27T14:55:27.120953+00:00"
+    },
+    {
+      "arxiv_id": "2612.40131",
+      "title": "Agentic AI in Project Management",
+      "score": 6.0,
+      "sent_at": "2026-12-27T14:55:27.120955+00:00"
     }
   ],
   "posts": []
