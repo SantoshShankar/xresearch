@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:03:26.909979+00:00",
+  "updated": "2026-12-28T18:15:47.605481+00:00",
   "papers": [
     {
       "arxiv_id": "2612.28817",
@@ -270,6 +270,36 @@
       "title": "Agentic AI in Project Management",
       "score": 6.0,
       "sent_at": "2026-12-27T14:55:27.120955+00:00"
+    },
+    {
+      "arxiv_id": "2612.41456",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "score": 9.0,
+      "sent_at": "2026-12-28T18:15:47.360871+00:00"
+    },
+    {
+      "arxiv_id": "2612.34357",
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "score": 9.0,
+      "sent_at": "2026-12-28T18:15:47.360889+00:00"
+    },
+    {
+      "arxiv_id": "2612.37610",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "score": 9.0,
+      "sent_at": "2026-12-28T18:15:47.360891+00:00"
+    },
+    {
+      "arxiv_id": "2612.41334",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "score": 9.0,
+      "sent_at": "2026-12-28T18:15:47.360893+00:00"
+    },
+    {
+      "arxiv_id": "2612.39241",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "score": 9.0,
+      "sent_at": "2026-12-28T18:15:47.360896+00:00"
     }
   ],
   "posts": []
