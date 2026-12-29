@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:49:48.015715+00:00",
+  "updated": "2026-12-29T16:02:12.675718+00:00",
   "papers": [
     {
       "arxiv_id": "2612.29395",
@@ -270,6 +270,36 @@
       "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
       "score": 9.0,
       "sent_at": "2026-12-28T18:15:47.360896+00:00"
+    },
+    {
+      "arxiv_id": "2612.42483",
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "score": 10.0,
+      "sent_at": "2026-12-29T16:02:12.423431+00:00"
+    },
+    {
+      "arxiv_id": "2612.44721",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "score": 9.0,
+      "sent_at": "2026-12-29T16:02:12.423448+00:00"
+    },
+    {
+      "arxiv_id": "2612.45387",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "score": 9.0,
+      "sent_at": "2026-12-29T16:02:12.423451+00:00"
+    },
+    {
+      "arxiv_id": "2612.42213",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "score": 9.0,
+      "sent_at": "2026-12-29T16:02:12.423454+00:00"
+    },
+    {
+      "arxiv_id": "2612.41976",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "score": 9.0,
+      "sent_at": "2026-12-29T16:02:12.423458+00:00"
     }
   ],
   "posts": []
