@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:57:21.366417+00:00",
+  "updated": "2026-12-30T15:40:59.029516+00:00",
   "papers": [
     {
       "arxiv_id": "2612.31328",
@@ -270,6 +270,36 @@
       "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
       "score": 9.0,
       "sent_at": "2026-12-29T16:02:12.423458+00:00"
+    },
+    {
+      "arxiv_id": "2612.44245",
+      "title": "When Agents Can Rewrite Model Weights",
+      "score": 9.0,
+      "sent_at": "2026-12-30T15:40:58.807700+00:00"
+    },
+    {
+      "arxiv_id": "2612.45409",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "score": 9.0,
+      "sent_at": "2026-12-30T15:40:58.807718+00:00"
+    },
+    {
+      "arxiv_id": "2612.43788",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "score": 9.0,
+      "sent_at": "2026-12-30T15:40:58.807721+00:00"
+    },
+    {
+      "arxiv_id": "2612.45443",
+      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "score": 9.0,
+      "sent_at": "2026-12-30T15:40:58.807722+00:00"
+    },
+    {
+      "arxiv_id": "2612.43893",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "score": 9.0,
+      "sent_at": "2026-12-30T15:40:58.807725+00:00"
     }
   ],
   "posts": []
