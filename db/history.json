@@ -869,6 +869,36 @@
       "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
       "score": 9.0,
       "sent_at": "2026-12-30T15:40:58.807725+00:00"
+    },
+    {
+      "arxiv_id": "2612.48151",
+      "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+      "score": 10.0,
+      "sent_at": "2026-12-31T15:50:41.887996+00:00"
+    },
+    {
+      "arxiv_id": "2612.47164",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "score": 9.0,
+      "sent_at": "2026-12-31T15:50:41.888013+00:00"
+    },
+    {
+      "arxiv_id": "2612.48994",
+      "title": "Omni Agents' Last Exam",
+      "score": 9.0,
+      "sent_at": "2026-12-31T15:50:41.888015+00:00"
+    },
+    {
+      "arxiv_id": "2612.45391",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "score": 9.0,
+      "sent_at": "2026-12-31T15:50:41.888017+00:00"
+    },
+    {
+      "arxiv_id": "2612.47620",
+      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "score": 9.0,
+      "sent_at": "2026-12-31T15:50:41.888022+00:00"
     }
   ],
   "posts": []
