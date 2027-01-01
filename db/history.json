@@ -869,6 +869,36 @@
       "title": "Learning the dynamics of clinical trajectories during hospitalization",
       "score": 9.0,
       "sent_at": "2026-12-31T15:50:41.888022+00:00"
+    },
+    {
+      "arxiv_id": "2612.51192",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "score": 9.0,
+      "sent_at": "2027-01-01T16:10:27.986239+00:00"
+    },
+    {
+      "arxiv_id": "2612.44359",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "score": 9.0,
+      "sent_at": "2027-01-01T16:10:27.986259+00:00"
+    },
+    {
+      "arxiv_id": "2612.47935",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "score": 9.0,
+      "sent_at": "2027-01-01T16:10:27.986262+00:00"
+    },
+    {
+      "arxiv_id": "2612.49296",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "score": 9.0,
+      "sent_at": "2027-01-01T16:10:27.986264+00:00"
+    },
+    {
+      "arxiv_id": "2612.48314",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "score": 9.0,
+      "sent_at": "2027-01-01T16:10:27.986267+00:00"
     }
   ],
   "posts": []
